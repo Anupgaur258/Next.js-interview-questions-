@@ -1,0 +1,173 @@
+/*
+====================================================
+NEXT.JS BASIC INTERVIEW QUESTIONS (30 QUESTIONS)
+Level: Internship / Beginner
+Language: Very Simple English
+====================================================
+*/
+
+/*
+1️⃣ What is Next.js?
+Next.js is a React framework for building websites.
+*/
+
+/*
+2️⃣ Is Next.js frontend or backend?
+Mainly frontend, but it can also create backend APIs.
+*/
+
+/*
+3️⃣ Why do we use Next.js?
+Because it is fast, SEO friendly, and easy to use.
+*/
+
+/*
+4️⃣ What is React?
+React is a JavaScript library for building UI.
+*/
+
+/*
+5️⃣ Relation between React and Next.js?
+Next.js is built on top of React.
+*/
+
+/*
+6️⃣ What is routing in Next.js?
+Routing means page navigation using file names.
+*/
+
+/*
+7️⃣ What is file-based routing?
+File name decides URL path automatically.
+*/
+
+/*
+8️⃣ What is pages folder?
+pages folder contains all routes of the app.
+*/
+
+/*
+9️⃣ What is index.js?
+index.js represents the home page (/).
+*/
+
+/*
+🔟 What is Link component?
+Used to navigate between pages without reload.
+*/
+import Link from "next/link";
+<Link href="/about">About</Link>
+
+/*
+1️⃣1️⃣ Link vs <a> tag?
+Link → fast navigation
+a tag → full page reload
+*/
+
+/*
+1️⃣2️⃣ What is SSR (simple)?
+Server creates page on request.
+*/
+
+/*
+1️⃣3️⃣ What is SSG (simple)?
+Page is created once at build time.
+*/
+
+/*
+1️⃣4️⃣ Which is faster: SSR or SSG?
+SSG is faster.
+*/
+
+/*
+1️⃣5️⃣ What is getStaticProps?
+Used to fetch data at build time.
+*/
+
+/*
+1️⃣6️⃣ What is getServerSideProps?
+Used to fetch data on every request.
+*/
+
+/*
+1️⃣7️⃣ What is dynamic routing?
+Creating routes using dynamic values.
+Example: pages/blog/[id].js
+*/
+
+/*
+1️⃣8️⃣ What is useRouter?
+Used to access route info.
+*/
+import { useRouter } from "next/router";
+const router = useRouter();
+
+/*
+1️⃣9️⃣ What is next/image?
+Used for image optimization.
+*/
+import Image from "next/image";
+
+/*
+2️⃣0️⃣ Why use next/image?
+It makes images smaller and faster.
+*/
+
+/*
+2️⃣1️⃣ What are API routes?
+Used to create backend APIs inside Next.js.
+*/
+export default function handler(req, res) {
+  res.status(200).json({ message: "Hello API" });
+}
+
+/*
+2️⃣2️⃣ Where are API routes stored?
+Inside pages/api folder.
+*/
+
+/*
+2️⃣3️⃣ What is npm run dev?
+Starts development server.
+*/
+
+/*
+2️⃣4️⃣ What is npm run build?
+Creates production-ready app.
+*/
+
+/*
+2️⃣5️⃣ What is npm start?
+Runs production server.
+*/
+
+/*
+2️⃣6️⃣ What is environment variable?
+Used to store secret data.
+*/
+process.env.NEXT_PUBLIC_API_URL
+
+/*
+2️⃣7️⃣ Why NEXT_PUBLIC keyword?
+To access variable in browser.
+*/
+
+/*
+2️⃣8️⃣ What is SEO?
+Search Engine Optimization.
+*/
+
+/*
+2️⃣9️⃣ How Next.js helps SEO?
+By server-side rendering.
+*/
+
+/*
+3️⃣0️⃣ Where is Next.js used?
+Blogs, ecommerce, dashboards, company websites.
+*/
+
+/*
+🔥 INTERNSHIP FINAL TIP
+Answer clearly, slowly, and with examples.
+*/
